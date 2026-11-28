@@ -1,7 +1,7 @@
 <div align="center">
 <h1 align="center">Hola, soy <a href="https://aristi.dev">Juan Carlos</a> 👋</h1>
 </div>
-<img width="956" height="361" alt="Gemini_Generated_Image_9ggwf19ggwf19ggw" src="https://github.com/user-attachments/assets/d04592ca-3e67-411c-a65e-2a3ae760a332" />
+<img width="1584" height="396" alt="Banner profesional para GitHub" src="https://github.com/user-attachments/assets/728d7f93-3fc2-4cc1-ad1c-0d50c2f0e48c" />
 
 [![Twitch Status](https://img.shields.io/twitch/status/makenshi86?style=social)](https://www.twitch.tv/makenshi86)
 [![GitHub followers](https://img.shields.io/github/followers/WhiteMakenshi?style=social)](https://github.com/WhiteMakenshi)
