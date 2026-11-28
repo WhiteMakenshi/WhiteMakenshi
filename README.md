@@ -1,5 +1,5 @@
 <div align="center">
-<h1 align="center">Hola, soy <a href="https://aristi.dev">Juan Carlos</a> 👋</h1>
+<h1 align="center">Hola, soy Juan Carlos👋</h1>
 </div>
 <img width="1584" height="396" alt="Banner profesional para GitHub" src="https://github.com/user-attachments/assets/728d7f93-3fc2-4cc1-ad1c-0d50c2f0e48c" />
 
